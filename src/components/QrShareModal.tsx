@@ -66,8 +66,8 @@ export function QrShareModal({
       width: 240,
       errorCorrectionLevel: 'M',
       color: {
-        dark: '#0B1210',
-        light: '#FAF5EB',
+        dark: '#0A101B',
+        light: '#F6F1E7',
       },
     })
       .then((svg) => {
@@ -100,8 +100,8 @@ export function QrShareModal({
         margin: 2,
         errorCorrectionLevel: 'M',
         color: {
-          dark: '#0B1210',
-          light: '#FAF5EB',
+          dark: '#0A101B',
+          light: '#F6F1E7',
         },
       });
 
@@ -111,26 +111,26 @@ export function QrShareModal({
       const ctx = canvas.getContext('2d');
       if (!ctx) return;
 
-      // Deep pine background
-      ctx.fillStyle = '#0B1210';
+      // Deep midnight sapphire background
+      ctx.fillStyle = '#0A101B';
       ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-      // Gold hairline outer frame
-      ctx.strokeStyle = 'rgba(229, 193, 123, 0.5)';
+      // Amber brass hairline outer frame
+      ctx.strokeStyle = 'rgba(226, 185, 111, 0.52)';
       ctx.lineWidth = 3;
       ctx.strokeRect(48, 48, canvas.width - 96, canvas.height - 96);
 
       // Heading text
-      ctx.fillStyle = '#E5C17B';
+      ctx.fillStyle = '#E2B96F';
       ctx.font = '500 28px Georgia, serif';
       ctx.textAlign = 'center';
       ctx.fillText('С Новым 2027 годом', canvas.width / 2, 138);
 
-      ctx.fillStyle = '#FAF5EB';
+      ctx.fillStyle = '#F6F1E7';
       ctx.font = 'italic 58px Georgia, serif';
-      ctx.fillText(`Для тебя, ${to.trim() || 'мамочка'}`, canvas.width / 2, 214);
+      ctx.fillText(`Для тебя, ${to.trim() || 'папочка'}`, canvas.width / 2, 214);
 
-      // Draw crisp QR code inside ivory frame
+      // Draw crisp QR code inside warm parchment frame
       const qrImg = new Image();
       await new Promise<void>((resolve, reject) => {
         qrImg.onload = () => resolve();
@@ -141,22 +141,22 @@ export function QrShareModal({
       const boxSize = 520;
       const boxX = (canvas.width - boxSize) / 2;
       const boxY = 290;
-      ctx.fillStyle = '#FAF5EB';
+      ctx.fillStyle = '#F6F1E7';
       ctx.fillRect(boxX - 24, boxY - 24, boxSize + 48, boxSize + 48);
       ctx.drawImage(qrImg, boxX, boxY, boxSize, boxSize);
 
       // Caption below QR
-      ctx.fillStyle = '#DDD3C3';
+      ctx.fillStyle = '#C8D7E8';
       ctx.font = '400 26px system-ui, sans-serif';
       ctx.fillText('Наведи камеру телефона на код,', canvas.width / 2, 920);
       ctx.fillText('чтобы открыть поздравление', canvas.width / 2, 960);
 
-      ctx.fillStyle = '#E5C17B';
+      ctx.fillStyle = '#E2B96F';
       ctx.font = 'italic 30px Georgia, serif';
-      ctx.fillText(from.trim() || 'с бесконечной любовью', canvas.width / 2, 1030);
+      ctx.fillText(from.trim() || 'с гордостью и любовью', canvas.width / 2, 1030);
 
       const link = document.createElement('a');
-      link.download = 'qr-novyi-god-mama-2027.png';
+      link.download = 'qr-novyi-god-papa-2027.png';
       link.href = canvas.toDataURL('image/png');
       link.click();
     } finally {
@@ -189,16 +189,16 @@ export function QrShareModal({
             exit={{ opacity: 0, scale: 0.96, y: 12 }}
             transition={{ duration: 0.3, ease: [0.16, 1, 0.3, 1] }}
             onClick={(e) => e.stopPropagation()}
-            className="relative w-full max-w-[820px] max-h-[90dvh] overflow-y-auto rounded-2xl bg-[#111C18] border border-[#E5C17B]/30 p-6 sm:p-8 shadow-[0_36px_90px_rgba(0,0,0,0.68)]"
+            className="relative w-full max-w-[820px] max-h-[90dvh] overflow-y-auto rounded-2xl bg-[#101929] border border-[#E2B96F]/30 p-6 sm:p-8 shadow-[0_36px_90px_rgba(0,0,0,0.68)]"
           >
             <div className="flex items-start justify-between gap-4 mb-6">
               <div>
-                <p className="text-xs text-[#E5C17B] tracking-wide mb-1">
+                <p className="text-xs text-[#E2B96F] tracking-wide mb-1">
                   Для печати или отправки в подарок
                 </p>
                 <h2
                   id="qr-modal-title"
-                  className="font-display text-3xl sm:text-4xl text-[#FAF5EB] leading-tight"
+                  className="font-display text-3xl sm:text-4xl text-[#F6F1E7] leading-tight"
                 >
                   QR-код поздравления
                 </h2>
@@ -208,7 +208,7 @@ export function QrShareModal({
                 type="button"
                 onClick={onClose}
                 aria-label="Закрыть окно QR-кода"
-                className="w-11 h-11 rounded-full border border-[#E5C17B]/25 text-[#DDD3C3] hover:text-[#FAF5EB] hover:border-[#E5C17B]/60 flex items-center justify-center transition-colors cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B]"
+                className="w-11 h-11 rounded-full border border-[#E2B96F]/25 text-[#C8D7E8] hover:text-[#F6F1E7] hover:border-[#E2B96F]/60 flex items-center justify-center transition-colors cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F]"
               >
                 <X className="w-5 h-5" />
               </button>
@@ -219,7 +219,7 @@ export function QrShareModal({
               <div className="md:col-span-5 flex flex-col items-center">
                 <div
                   data-testid="qr-svg-wrapper"
-                  className="w-full max-w-[260px] aspect-square rounded-2xl bg-[#FAF5EB] p-4 shadow-lg flex items-center justify-center"
+                  className="w-full max-w-[260px] aspect-square rounded-2xl bg-[#F6F1E7] p-4 shadow-lg flex items-center justify-center"
                 >
                   {qrSvg ? (
                     <div
@@ -227,11 +227,11 @@ export function QrShareModal({
                       dangerouslySetInnerHTML={{ __html: qrSvg }}
                     />
                   ) : (
-                    <span className="text-xs text-[#1C2420]">Создаём QR-код...</span>
+                    <span className="text-xs text-[#17202E]">Создаём QR-код...</span>
                   )}
                 </div>
 
-                <p className="mt-3 text-center text-xs text-[#DDD3C3]/85 max-w-[250px] leading-relaxed">
+                <p className="mt-3 text-center text-xs text-[#C8D7E8]/85 max-w-[250px] leading-relaxed">
                   Распечатай на открытке или покажи с экрана — камера iPhone и Android откроет сайт сразу.
                 </p>
 
@@ -239,7 +239,7 @@ export function QrShareModal({
                   type="button"
                   onClick={handleDownloadCard}
                   disabled={downloading}
-                  className="mt-5 w-full max-w-[260px] h-11 px-5 rounded-xl bg-[#E5C17B] text-[#0B1210] text-sm font-semibold hover:bg-[#F3DBA8] disabled:opacity-60 active:scale-[0.98] transition-all inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3DBA8]"
+                  className="mt-5 w-full max-w-[260px] h-11 px-5 rounded-xl bg-[#E2B96F] text-[#0A101B] text-sm font-semibold hover:bg-[#F3D59B] disabled:opacity-60 active:scale-[0.98] transition-all inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3D59B]"
                 >
                   <Download className="w-4 h-4" aria-hidden="true" />
                   <span>{downloading ? 'Готовим карточку...' : 'Скачать QR (PNG)'}</span>
@@ -248,16 +248,16 @@ export function QrShareModal({
                 <button
                   type="button"
                   onClick={handleCopy}
-                  className="mt-2.5 w-full max-w-[260px] h-11 px-5 rounded-xl border border-[#E5C17B]/30 text-[#FAF5EB] text-xs font-medium hover:bg-[#1D3029] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B]"
+                  className="mt-2.5 w-full max-w-[260px] h-11 px-5 rounded-xl border border-[#E2B96F]/30 text-[#F6F1E7] text-xs font-medium hover:bg-[#1B2A44] transition-colors inline-flex items-center justify-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F]"
                 >
                   {copied ? (
                     <>
-                      <Check className="w-4 h-4 text-[#E5C17B]" aria-hidden="true" />
+                      <Check className="w-4 h-4 text-[#E2B96F]" aria-hidden="true" />
                       <span>Ссылка скопирована</span>
                     </>
                   ) : (
                     <>
-                      <Copy className="w-4 h-4 text-[#E5C17B]" aria-hidden="true" />
+                      <Copy className="w-4 h-4 text-[#E2B96F]" aria-hidden="true" />
                       <span>Копировать ссылку</span>
                     </>
                   )}
@@ -267,8 +267,8 @@ export function QrShareModal({
               {/* Right: personalization fields encoded straight into the QR link */}
               <div className="md:col-span-7 space-y-4">
                 <div>
-                  <label htmlFor="qr-to-input" className="block text-xs text-[#E5C17B] mb-1.5">
-                    Как обратиться к маме
+                  <label htmlFor="qr-to-input" className="block text-xs text-[#E2B96F] mb-1.5">
+                    Как обратиться к папе
                   </label>
                   <input
                     id="qr-to-input"
@@ -276,13 +276,13 @@ export function QrShareModal({
                     maxLength={MAX_FIELD_LENGTH.to}
                     value={to}
                     onChange={(e) => setTo(e.target.value)}
-                    placeholder="мамочка"
-                    className="w-full h-11 px-3.5 rounded-xl bg-[#0B1210] border border-[#E5C17B]/25 text-sm text-[#FAF5EB] placeholder:text-[#DDD3C3]/40 focus:outline-none focus:border-[#E5C17B]"
+                    placeholder="папочка"
+                    className="w-full h-11 px-3.5 rounded-xl bg-[#0A101B] border border-[#E2B96F]/25 text-sm text-[#F6F1E7] placeholder:text-[#C8D7E8]/40 focus:outline-none focus:border-[#E2B96F]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="qr-from-input" className="block text-xs text-[#E5C17B] mb-1.5">
+                  <label htmlFor="qr-from-input" className="block text-xs text-[#E2B96F] mb-1.5">
                     Подпись в конце
                   </label>
                   <input
@@ -291,13 +291,13 @@ export function QrShareModal({
                     maxLength={MAX_FIELD_LENGTH.from}
                     value={from}
                     onChange={(e) => setFrom(e.target.value)}
-                    placeholder="с бесконечной любовью"
-                    className="w-full h-11 px-3.5 rounded-xl bg-[#0B1210] border border-[#E5C17B]/25 text-sm text-[#FAF5EB] placeholder:text-[#DDD3C3]/40 focus:outline-none focus:border-[#E5C17B]"
+                    placeholder="с гордостью и любовью"
+                    className="w-full h-11 px-3.5 rounded-xl bg-[#0A101B] border border-[#E2B96F]/25 text-sm text-[#F6F1E7] placeholder:text-[#C8D7E8]/40 focus:outline-none focus:border-[#E2B96F]"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="qr-note-input" className="block text-xs text-[#E5C17B] mb-1.5">
+                  <label htmlFor="qr-note-input" className="block text-xs text-[#E2B96F] mb-1.5">
                     Твоя личная строка в письме
                   </label>
                   <textarea
@@ -306,12 +306,12 @@ export function QrShareModal({
                     maxLength={MAX_FIELD_LENGTH.note}
                     value={note}
                     onChange={(e) => setNote(e.target.value)}
-                    className="w-full p-3.5 rounded-xl bg-[#0B1210] border border-[#E5C17B]/25 text-sm text-[#FAF5EB] leading-relaxed focus:outline-none focus:border-[#E5C17B] resize-none"
+                    className="w-full p-3.5 rounded-xl bg-[#0A101B] border border-[#E2B96F]/25 text-sm text-[#F6F1E7] leading-relaxed focus:outline-none focus:border-[#E2B96F] resize-none"
                   />
                 </div>
 
                 <div>
-                  <label htmlFor="qr-base-url" className="block text-xs text-[#DDD3C3]/80 mb-1.5">
+                  <label htmlFor="qr-base-url" className="block text-xs text-[#C8D7E8]/80 mb-1.5">
                     Адрес опубликованного сайта для QR-кода
                   </label>
                   <input
@@ -319,10 +319,10 @@ export function QrShareModal({
                     type="url"
                     value={baseUrl}
                     onChange={(e) => setBaseUrl(e.target.value)}
-                    className="w-full h-10 px-3.5 rounded-xl bg-[#0B1210] border border-[#E5C17B]/20 text-xs text-[#DDD3C3] focus:outline-none focus:border-[#E5C17B]"
+                    className="w-full h-10 px-3.5 rounded-xl bg-[#0A101B] border border-[#E2B96F]/20 text-xs text-[#C8D7E8] focus:outline-none focus:border-[#E2B96F]"
                   />
                   {showLocalhostHint && (
-                    <p className="mt-1.5 text-[11px] text-[#E5C17B]/90 leading-relaxed">
+                    <p className="mt-1.5 text-[11px] text-[#E2B96F]/90 leading-relaxed">
                       Сейчас открыт локальный адрес. После публикации вставь сюда публичную ссылку — тогда QR-код откроется с любого телефона.
                     </p>
                   )}
@@ -332,7 +332,7 @@ export function QrShareModal({
                   <button
                     type="button"
                     onClick={handleApplyAndClose}
-                    className="h-11 px-6 rounded-xl bg-[#1D3029] border border-[#E5C17B]/40 text-[#FAF5EB] text-sm font-medium hover:bg-[#243C33] transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B]"
+                    className="h-11 px-6 rounded-xl bg-[#1B2A44] border border-[#E2B96F]/40 text-[#F6F1E7] text-sm font-medium hover:bg-[#233556] transition-colors cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F]"
                   >
                     Применить на сайте
                   </button>

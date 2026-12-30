@@ -20,10 +20,10 @@ interface FireworkParticle {
 }
 
 const PALETTES = [
-  ['#F3DBA8', '#E5C17B', '#FAF5EB'],
-  ['#F6C5A2', '#E8A582', '#FAF5EB'],
-  ['#E5C17B', '#C99B50', '#FFF6DF'],
-  ['#DFC89E', '#B8D4C2', '#FAF5EB'],
+  ['#F3D59B', '#E2B96F', '#F6F1E7'],
+  ['#DCE8F5', '#C8D7E8', '#F6F1E7'],
+  ['#E2B96F', '#C78E52', '#FFF4D8'],
+  ['#D6B48C', '#9EC0E6', '#F6F1E7'],
 ];
 
 export function FireworksCanvas({ salvoNonce, soundEnabled, onBurst }: FireworksCanvasProps) {

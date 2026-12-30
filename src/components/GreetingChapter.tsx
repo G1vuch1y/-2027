@@ -27,7 +27,7 @@ export function GreetingChapter({
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
-            className="text-sm text-[#E5C17B] tracking-wide mb-3 tabular-nums"
+            className="text-sm text-[#E2B96F] tracking-wide mb-3 tabular-nums"
           >
             31 декабря 2026 · 1 января 2027
           </motion.p>
@@ -36,26 +36,26 @@ export function GreetingChapter({
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.06, ease: [0.16, 1, 0.3, 1] }}
-            className="font-display text-balance text-5xl sm:text-6xl lg:text-[4.25rem] font-medium text-[#FAF5EB] leading-[1.04] mb-5"
+            className="font-display text-balance text-5xl sm:text-6xl lg:text-[4rem] font-medium text-[#F6F1E7] leading-[1.08] mb-5"
           >
-            С Новым годом, <span className="italic text-[#F3DBA8]">{recipientName}</span>!
+            С Новым годом, <span className="italic text-[#F3D59B]">{recipientName}</span>!
           </motion.h1>
 
           <motion.p
             initial={{ opacity: 0, y: 12 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.65, delay: 0.12, ease: [0.16, 1, 0.3, 1] }}
-            className="text-base sm:text-[17px] text-[#DDD3C3] leading-[1.7] max-w-lg mb-6"
+            className="text-base sm:text-[17px] text-[#C8D7E8] leading-[1.7] max-w-lg mb-6"
           >
-            Пусть 2027-й постучится к тебе без суеты — с запахом мандаринов и хороших новостей.
-            Официально разрешаю в этом году больше отдыхать, чаще улыбаться и совсем не переживать по пустякам.
+            Пусть 2027-й принесёт крепкое здоровье, спокойные вечера у тепла и только те задачи,
+            которые хочется решать с азартом. Спасибо, что всегда держишь курс ровно и прикрываешь спину.
           </motion.p>
 
           <motion.p
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             transition={{ duration: 0.6, delay: 0.18 }}
-            className="font-display italic text-xl text-[#E5C17B]/90 mb-8"
+            className="font-display italic text-xl text-[#E2B96F]/90 mb-8"
           >
             — {senderLabel}
           </motion.p>
@@ -69,7 +69,7 @@ export function GreetingChapter({
             <button
               type="button"
               onClick={onNext}
-              className="h-12 px-7 rounded-full bg-[#E5C17B] text-[#0B1210] text-sm font-semibold hover:bg-[#F3DBA8] active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3DBA8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1210]"
+              className="h-12 px-7 rounded-full bg-[#E2B96F] text-[#0A101B] text-sm font-semibold hover:bg-[#F3D59B] active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3D59B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A101B]"
             >
               <span>Читать письмо</span>
               <ArrowRight className="w-4 h-4" aria-hidden="true" />
@@ -78,34 +78,34 @@ export function GreetingChapter({
             <button
               type="button"
               onClick={onCelebrate}
-              className="h-12 px-5 rounded-full border border-[#E5C17B]/35 text-[#FAF5EB] text-sm font-medium hover:bg-[#E5C17B]/12 hover:border-[#E5C17B]/60 active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B]"
+              className="h-12 px-5 rounded-full border border-[#E2B96F]/35 text-[#F6F1E7] text-sm font-medium hover:bg-[#E2B96F]/12 hover:border-[#E2B96F]/65 active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F]"
             >
-              <Sparkles className="w-4 h-4 text-[#E5C17B]" aria-hidden="true" />
+              <Sparkles className="w-4 h-4 text-[#E2B96F]" aria-hidden="true" />
               <span>Золотой снег</span>
             </button>
           </motion.div>
         </div>
 
-        {/* Right visual anchor — festive Christmas tree */}
+        {/* Right visual anchor — stately stone fireplace & leather armchair */}
         <motion.div
           initial={{ opacity: 0, scale: 0.97, y: 14 }}
           animate={{ opacity: 1, scale: 1, y: 0 }}
           transition={{ duration: 0.75, delay: 0.1, ease: [0.16, 1, 0.3, 1] }}
           className="lg:col-span-6"
         >
-          <div className="relative w-full aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:h-[470px] rounded-2xl overflow-hidden bg-[#13201C] border border-[#E5C17B]/20 shadow-[0_28px_72px_rgba(0,0,0,0.5)]">
+          <div className="relative w-full aspect-[4/5] sm:aspect-[4/3] lg:aspect-auto lg:h-[470px] rounded-2xl overflow-hidden bg-[#141F33] border border-[#E2B96F]/22 shadow-[0_28px_72px_rgba(0,0,0,0.55)]">
             <img
-              src={MEDIA_ASSETS.festiveTree}
-              alt="Уютная новогодняя ёлка с тёплыми огнями у камина"
+              src={MEDIA_ASSETS.heroFireplace}
+              alt="Тёплый каменный камин и кожаное кресло в зимнем доме"
               referrerPolicy="no-referrer"
               className="w-full h-full object-cover object-center"
             />
-            <div className="absolute inset-0 bg-gradient-to-t from-[#0B1210]/70 via-transparent to-transparent pointer-events-none" />
-            <div className="absolute bottom-5 left-6 right-6 flex items-baseline justify-between gap-4 text-[#FAF5EB]">
+            <div className="absolute inset-0 bg-gradient-to-t from-[#0A101B]/72 via-transparent to-transparent pointer-events-none" />
+            <div className="absolute bottom-5 left-6 right-6 flex items-baseline justify-between gap-4 text-[#F6F1E7]">
               <span className="font-display italic text-xl sm:text-2xl">
-                Самого светлого года
+                Крепкого и светлого года
               </span>
-              <span className="text-xs text-[#F3DBA8] tabular-nums whitespace-nowrap">
+              <span className="text-xs text-[#F3D59B] tabular-nums whitespace-nowrap">
                 2027
               </span>
             </div>
@@ -118,17 +118,17 @@ export function GreetingChapter({
         initial={{ opacity: 0, y: 14 }}
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.65, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
-        className="mt-10 pt-8 border-t border-[#E5C17B]/18 grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10"
+        className="mt-10 pt-8 border-t border-[#E2B96F]/18 grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-10"
       >
         {PROMISES.map((item) => (
           <div key={item.index} className="flex flex-col gap-2.5">
-            <span className="text-xs text-[#E5C17B] tabular-nums tracking-wide">
+            <span className="text-xs text-[#E2B96F] tabular-nums tracking-wide">
               {item.index}.
             </span>
-            <h2 className="font-display text-2xl sm:text-[1.7rem] text-[#FAF5EB] leading-tight">
+            <h2 className="font-display text-2xl sm:text-[1.65rem] text-[#F6F1E7] leading-tight">
               {item.title}
             </h2>
-            <p className="text-sm text-[#DDD3C3]/90 leading-relaxed">
+            <p className="text-sm text-[#C8D7E8]/90 leading-relaxed">
               {item.text}
             </p>
           </div>

@@ -23,7 +23,7 @@ import {
   type SkyWish,
 } from './utils/greetingParams';
 
-const WISHES_STORAGE_KEY = 'mom_ny_2027_sky_wishes_v1';
+const WISHES_STORAGE_KEY = 'dad_ny_2027_sky_wishes_v1';
 
 const CHAPTER_TRANSITION = {
   initial: { opacity: 0, y: 18, scale: 0.985 },
@@ -156,7 +156,7 @@ export default function App() {
   const showChrome = chapter !== 'intro';
 
   return (
-    <div className="relative min-h-[100dvh] bg-[#0B1210] text-[#F5EFE6] overflow-x-clip">
+    <div className="relative min-h-[100dvh] bg-[#0A101B] text-[#F6F1E7] overflow-x-clip">
       {/* Persistent snowfall & golden celebration storm layer */}
       <AtmosphereCanvas burstNonce={burstNonce} stormNonce={stormNonce} warmth={warmth} />
 
@@ -168,13 +168,13 @@ export default function App() {
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -14 }}
             transition={{ duration: 0.45, ease: [0.16, 1, 0.3, 1] }}
-            className="fixed top-0 inset-x-0 z-40 h-16 px-5 sm:px-8 lg:px-10 bg-[#0B1210]/78 backdrop-blur-md border-b border-[#E5C17B]/14 flex items-center justify-between gap-8"
+            className="fixed top-0 inset-x-0 z-40 h-16 px-5 sm:px-8 lg:px-10 bg-[#0A101B]/80 backdrop-blur-md border-b border-[#E2B96F]/16 flex items-center justify-between gap-8"
           >
             {/* Zone 1: Single wordmark */}
             <button
               type="button"
               onClick={() => navigateTo('greeting')}
-              className="font-display text-xl sm:text-[1.35rem] font-medium text-[#FAF5EB] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B] rounded"
+              className="font-display text-xl sm:text-[1.35rem] font-medium text-[#F6F1E7] whitespace-nowrap shrink-0 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F] rounded"
             >
               С Новым 2027
             </button>
@@ -192,8 +192,8 @@ export default function App() {
                     type="button"
                     onClick={() => navigateTo(item.id)}
                     aria-current={isActive ? 'page' : undefined}
-                    className={`relative py-2 whitespace-nowrap shrink-0 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B] rounded ${
-                      isActive ? 'text-[#F3DBA8]' : 'text-[#DDD3C3]/80 hover:text-[#FAF5EB]'
+                    className={`relative py-2 whitespace-nowrap shrink-0 transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F] rounded ${
+                      isActive ? 'text-[#F3D59B]' : 'text-[#C8D7E8]/80 hover:text-[#F6F1E7]'
                     }`}
                   >
                     {item.label}
@@ -201,7 +201,7 @@ export default function App() {
                       <motion.span
                         layoutId="nav-active-underline"
                         transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-                        className="absolute inset-x-0 -bottom-[1px] h-[1.5px] bg-[#E5C17B]"
+                        className="absolute inset-x-0 -bottom-[1px] h-[1.5px] bg-[#E2B96F]"
                       />
                     )}
                   </button>
@@ -217,16 +217,16 @@ export default function App() {
                 aria-label={soundEnabled ? 'Выключить музыку' : 'Включить музыку'}
                 aria-pressed={soundEnabled}
                 data-playing={soundEnabled ? 'true' : 'false'}
-                className="h-10 px-3 rounded-full text-[#DDD3C3] hover:text-[#F3DBA8] hover:bg-[#16241F] inline-flex items-center gap-2 transition-colors cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B]"
+                className="h-10 px-3 rounded-full text-[#C8D7E8] hover:text-[#F3D59B] hover:bg-[#141F33] inline-flex items-center gap-2 transition-colors cursor-pointer shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F]"
               >
                 {soundEnabled ? (
                   <>
                     <span className="inline-flex items-end gap-[2.5px] h-3.5" aria-hidden="true">
-                      <span className="eq-bar w-[2px] h-3 bg-[#E5C17B] rounded-full" />
-                      <span className="eq-bar w-[2px] h-3.5 bg-[#E5C17B] rounded-full" style={{ animationDelay: '-0.35s' }} />
-                      <span className="eq-bar w-[2px] h-2.5 bg-[#E5C17B] rounded-full" style={{ animationDelay: '-0.7s' }} />
+                      <span className="eq-bar w-[2px] h-3 bg-[#E2B96F] rounded-full" />
+                      <span className="eq-bar w-[2px] h-3.5 bg-[#E2B96F] rounded-full" style={{ animationDelay: '-0.35s' }} />
+                      <span className="eq-bar w-[2px] h-2.5 bg-[#E2B96F] rounded-full" style={{ animationDelay: '-0.7s' }} />
                     </span>
-                    <Volume2 className="w-4 h-4 text-[#E5C17B]" aria-hidden="true" />
+                    <Volume2 className="w-4 h-4 text-[#E2B96F]" aria-hidden="true" />
                   </>
                 ) : (
                   <VolumeX className="w-4 h-4" aria-hidden="true" />
@@ -236,7 +236,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setQrOpen(true)}
-                className="h-10 px-4 rounded-full bg-[#E5C17B] text-[#0B1210] text-xs font-semibold hover:bg-[#F3DBA8] active:scale-[0.98] transition-all inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3DBA8]"
+                className="h-10 px-4 rounded-full bg-[#E2B96F] text-[#0A101B] text-xs font-semibold hover:bg-[#F3D59B] active:scale-[0.98] transition-all inline-flex items-center gap-1.5 cursor-pointer whitespace-nowrap shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3D59B]"
               >
                 <QrCode className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>QR-код</span>
@@ -338,7 +338,7 @@ export default function App() {
             exit={{ opacity: 0, y: 20 }}
             transition={{ duration: 0.4, ease: [0.16, 1, 0.3, 1] }}
             aria-label="Мобильная навигация по главам"
-            className="md:hidden fixed bottom-0 inset-x-0 z-40 h-14 px-2 bg-[#0B1210]/90 backdrop-blur-md border-t border-[#E5C17B]/18 grid grid-cols-4 items-center"
+            className="md:hidden fixed bottom-0 inset-x-0 z-40 h-14 px-2 bg-[#0A101B]/92 backdrop-blur-md border-t border-[#E2B96F]/18 grid grid-cols-4 items-center"
           >
             {CHAPTER_NAV.map((item) => {
               const isActive = chapter === item.id;
@@ -348,10 +348,10 @@ export default function App() {
                   type="button"
                   onClick={() => navigateTo(item.id)}
                   aria-current={isActive ? 'page' : undefined}
-                  className={`h-full text-[12px] font-medium whitespace-nowrap transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#E5C17B] ${
+                  className={`h-full text-[12px] font-medium whitespace-nowrap transition-colors cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#E2B96F] ${
                     isActive
-                      ? 'text-[#F3DBA8] underline underline-offset-4'
-                      : 'text-[#DDD3C3]/75'
+                      ? 'text-[#F3D59B] underline underline-offset-4'
+                      : 'text-[#C8D7E8]/75'
                   }`}
                 >
                   {item.label}
