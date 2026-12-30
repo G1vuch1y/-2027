@@ -1,25 +1,26 @@
 @import "tailwindcss";
 
 @theme {
-  --font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
   --font-sans: "Manrope", system-ui, -apple-system, sans-serif;
 
-  --color-sapphire-950: #0A101B;
-  --color-sapphire-900: #101929;
-  --color-sapphire-850: #141F33;
-  --color-sapphire-800: #1B2A44;
-  --color-brass: #E2B96F;
-  --color-brass-light: #F3D59B;
-  --color-frost: #C8D7E8;
-  --color-parchment: #F6F1E7;
-  --color-ink: #17202E;
-  --color-copper: #8C3128;
+  --color-pine-950: #0B1210;
+  --color-pine-900: #111C18;
+  --color-pine-850: #16241F;
+  --color-pine-800: #1D3029;
+  --color-champagne: #E5C17B;
+  --color-champagne-light: #F3DBA8;
+  --color-ivory: #FAF5EB;
+  --color-ivory-muted: #DDD3C3;
+  --color-ink: #1C2420;
+  --color-wax: #9E2A2B;
+  --color-wax-dark: #7A1F20;
 }
 
 @layer base {
   html {
-    background-color: #0A101B;
-    color: #F4F1EA;
+    background-color: #0B1210;
+    color: #F5EFE6;
     font-family: var(--font-sans);
     scroll-behavior: smooth;
     -webkit-tap-highlight-color: transparent;
@@ -28,7 +29,7 @@
   body {
     overflow-x: hidden;
     min-height: 100dvh;
-    background-color: #0A101B;
+    background-color: #0B1210;
   }
 
   h1, h2, h3, .font-display {
@@ -41,13 +42,13 @@
   text-wrap: balance;
 }
 
-/* Warm parchment linen paper surface for Dad's letter and wish card backs */
+/* Subtle cotton-paper grain overlay for the letter chapter */
 .cotton-paper {
-  background-color: #F6F1E7;
+  background-color: #FAF5EB;
   background-image:
-    radial-gradient(ellipse at 18% 0%, rgba(226, 185, 111, 0.16), transparent 55%),
-    radial-gradient(ellipse at 85% 100%, rgba(27, 42, 68, 0.06), transparent 50%),
-    linear-gradient(180deg, #F9F5EC 0%, #EFE8DA 100%);
+    radial-gradient(ellipse at 20% 0%, rgba(229, 193, 123, 0.14), transparent 55%),
+    radial-gradient(ellipse at 85% 100%, rgba(158, 42, 43, 0.05), transparent 50%),
+    linear-gradient(180deg, #FCF8F0 0%, #F5EDE0 100%);
 }
 
 /* 3D card flip helpers */
@@ -71,7 +72,7 @@
 /* Subtle warm glow for lit candle state */
 @keyframes candleBreath {
   0%, 100% {
-    opacity: 0.75;
+    opacity: 0.72;
     transform: scale(1);
   }
   50% {
@@ -110,13 +111,13 @@
   animation-delay: var(--lantern-delay, 0s);
 }
 
-/* Deep burgundy-copper wax seal for Dad's envelope */
+/* Wax seal subtle shimmer on hover */
 .wax-seal-surface {
-  background: radial-gradient(circle at 32% 28%, #B44B3E 0%, #8C3128 52%, #5D1D17 100%);
+  background: radial-gradient(circle at 32% 28%, #C04445 0%, #9E2A2B 52%, #6E1C1D 100%);
   box-shadow:
-    0 12px 32px rgba(0, 0, 0, 0.58),
-    inset 0 2px 6px rgba(255, 224, 198, 0.25),
-    inset 0 -4px 10px rgba(36, 10, 8, 0.58);
+    0 12px 32px rgba(0, 0, 0, 0.55),
+    inset 0 2px 6px rgba(255, 220, 200, 0.25),
+    inset 0 -4px 10px rgba(45, 8, 8, 0.55);
 }
 
 @keyframes eqBar {

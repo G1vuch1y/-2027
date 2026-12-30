@@ -44,7 +44,7 @@ interface Spark {
   color: string;
 }
 
-const GOLD_PALETTE = ['#FFF4D8', '#F3D59B', '#E2B96F', '#DCE8F5'];
+const GOLD_PALETTE = ['#FFF6DF', '#F3DBA8', '#E5C17B', '#DFB160'];
 
 export function AtmosphereCanvas({
   burstNonce = 0,
@@ -70,7 +70,7 @@ export function AtmosphereCanvas({
     const h = canvas.clientHeight || window.innerHeight;
     const cx = w * 0.5;
     const cy = h * 0.45;
-    const palette = ['#F3D59B', '#E2B96F', '#F6F1E7', '#C8D7E8'];
+    const palette = ['#F3DBA8', '#E5C17B', '#FAF5EB', '#D49A6A'];
 
     for (let i = 0; i < 42; i++) {
       const angle = (Math.PI * 2 * i) / 42 + (Math.random() - 0.5) * 0.25;
@@ -176,9 +176,9 @@ export function AtmosphereCanvas({
       // Subtle warm golden wash during active golden snowstorm
       if (stormGlowRef.current > 0.01) {
         const grad = ctx.createLinearGradient(0, 0, 0, height);
-        grad.addColorStop(0, `rgba(226, 185, 111, ${stormGlowRef.current * 0.14})`);
-        grad.addColorStop(0.55, `rgba(226, 185, 111, ${stormGlowRef.current * 0.05})`);
-        grad.addColorStop(1, 'rgba(226, 185, 111, 0)');
+        grad.addColorStop(0, `rgba(229, 193, 123, ${stormGlowRef.current * 0.14})`);
+        grad.addColorStop(0.55, `rgba(229, 193, 123, ${stormGlowRef.current * 0.05})`);
+        grad.addColorStop(1, 'rgba(229, 193, 123, 0)');
         ctx.fillStyle = grad;
         ctx.fillRect(0, 0, width, height);
         stormGlowRef.current *= 0.988;
@@ -205,8 +205,8 @@ export function AtmosphereCanvas({
         ctx.beginPath();
         ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
         ctx.fillStyle = isWarm
-          ? `rgba(226, 185, 111, ${f.alpha * (warmthRef.current ? 0.92 : 0.72)})`
-          : `rgba(210, 224, 240, ${f.alpha})`;
+          ? `rgba(229, 193, 123, ${f.alpha * (warmthRef.current ? 0.92 : 0.72)})`
+          : `rgba(245, 239, 230, ${f.alpha})`;
         ctx.fill();
       }
 

@@ -5,7 +5,7 @@ interface OrnamentMotifProps {
   className?: string;
 }
 
-export function OrnamentMotif({ type, className = 'w-10 h-10 text-[#E2B96F]' }: OrnamentMotifProps) {
+export function OrnamentMotif({ type, className = 'w-10 h-10 text-[#E5C17B]' }: OrnamentMotifProps) {
   switch (type) {
     case 'snowflake':
       return (

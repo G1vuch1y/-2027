@@ -12,9 +12,9 @@ export interface SkyWish {
 }
 
 export const DEFAULT_GREETING: Omit<GreetingPersonalization, 'autostart'> = {
-  to: 'папочка',
-  from: 'с гордостью и любовью',
-  note: 'Спасибо, что всегда остаёшься моей главной опорой и лучшим примером того, каким должен быть человек.',
+  to: 'мамочка',
+  from: 'с бесконечной любовью',
+  note: 'Если в мире и есть настоящее волшебство, то оно точно живёт в твоих руках и в твоей улыбке.',
 };
 
 export const MAX_FIELD_LENGTH = {

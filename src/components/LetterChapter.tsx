@@ -75,7 +75,7 @@ export function LetterChapter({
     }
 
     const embers: EmberParticle[] = [];
-    const colors = ['#FFF4D8', '#F3D59B', '#F28E36', '#C9442A', '#E2B96F'];
+    const colors = ['#FFF2C6', '#FFCF70', '#F28E36', '#C9442A', '#E5C17B'];
     const durationMs = 2000;
     const startedAt = performance.now();
     let rafId = 0;
@@ -177,7 +177,7 @@ export function LetterChapter({
   return (
     <section
       className="relative w-full max-w-[920px] mx-auto px-5 sm:px-8 pt-20 md:pt-28 pb-28 md:pb-20 flex flex-col items-center"
-      aria-label="Письмо папе"
+      aria-label="Письмо маме"
     >
       {/* Subtle warm radial glow behind paper when lit / burning */}
       <div
@@ -198,10 +198,10 @@ export function LetterChapter({
         transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
         className="w-full max-w-[680px] flex items-center justify-between gap-4 mb-6"
       >
-        <p className="text-sm text-[#E2B96F] tracking-wide">
-          Глава 02 · По душам
+        <p className="text-sm text-[#E5C17B] tracking-wide">
+          Глава 02 · Тёплые слова
         </p>
-        <span className="text-xs text-[#C8D7E8]/75 tabular-nums">
+        <span className="text-xs text-[#DDD3C3]/75 tabular-nums">
           Декабрь 2026
         </span>
       </motion.div>
@@ -229,25 +229,25 @@ export function LetterChapter({
                       }
                     : undefined
                 }
-                className={`relative w-full rounded-2xl cotton-paper text-[#17202E] px-7 sm:px-12 lg:px-14 py-10 sm:py-14 transition-shadow duration-500 ${
+                className={`relative w-full rounded-2xl cotton-paper text-[#1C2420] px-7 sm:px-12 lg:px-14 py-10 sm:py-14 transition-shadow duration-500 ${
                   burnState === 'burning'
                     ? 'shadow-[0_24px_80px_rgba(242,142,54,0.38)]'
-                    : 'shadow-[0_28px_72px_rgba(0,0,0,0.55)]'
+                    : 'shadow-[0_28px_72px_rgba(0,0,0,0.5)]'
                 }`}
               >
                 {/* Top stamp line */}
-                <div className="flex items-center justify-between gap-4 pb-6 mb-8 border-b border-[#17202E]/12">
-                  <span className="text-xs text-[#4C5868] tracking-wide tabular-nums">
-                    Самому надёжному
+                <div className="flex items-center justify-between gap-4 pb-6 mb-8 border-b border-[#1C2420]/12">
+                  <span className="text-xs text-[#59605B] tracking-wide tabular-nums">
+                    Для самой дорогой
                   </span>
-                  <div className="flex items-center gap-2 text-xs text-[#8C3128] font-medium">
+                  <div className="flex items-center gap-2 text-xs text-[#9E2A2B] font-medium">
                     <span className="w-2.5 h-2.5 rounded-full wax-seal-surface inline-block" aria-hidden="true" />
                     <span>Личное письмо</span>
                   </div>
                 </div>
 
-                <h1 className="font-display text-4xl sm:text-5xl font-medium text-[#17202E] leading-tight mb-7">
-                  Дорогой <span className="italic">{recipientName}</span>,
+                <h1 className="font-display text-4xl sm:text-5xl font-medium text-[#1C2420] leading-tight mb-7">
+                  Дорогая <span className="italic">{recipientName}</span>,
                 </h1>
 
                 <div className="space-y-5 text-[15px] sm:text-base leading-[1.82] text-[#28312C] max-w-[60ch]">
@@ -293,15 +293,15 @@ export function LetterChapter({
                   )}
                 </div>
 
-                <div className="mt-10 pt-7 border-t border-[#17202E]/12 flex flex-wrap items-end justify-between gap-4">
+                <div className="mt-10 pt-7 border-t border-[#1C2420]/12 flex flex-wrap items-end justify-between gap-4">
                   <div>
-                    <p className="text-xs text-[#4C5868] mb-1">Всегда на связи,</p>
-                    <p className="font-display italic text-2xl sm:text-3xl text-[#17202E]">
+                    <p className="text-xs text-[#59605B] mb-1">Всегда рядом,</p>
+                    <p className="font-display italic text-2xl sm:text-3xl text-[#1C2420]">
                       {senderLabel}
                     </p>
                   </div>
 
-                  <span className="font-display text-lg text-[#8C3128] tabular-nums">
+                  <span className="font-display text-lg text-[#9E2A2B] tabular-nums">
                     2027
                   </span>
                 </div>
@@ -325,23 +325,23 @@ export function LetterChapter({
               exit={{ opacity: 0, y: -12 }}
               transition={{ duration: 0.75, ease: [0.16, 1, 0.3, 1] }}
               data-burn-state="burned"
-              className="w-full rounded-2xl bg-[#101929]/92 border border-[#E2B96F]/30 px-8 sm:px-14 py-14 sm:py-16 text-center shadow-[0_28px_72px_rgba(226,185,111,0.12)]"
+              className="w-full rounded-2xl bg-[#111C18]/90 border border-[#E5C17B]/28 px-8 sm:px-14 py-14 sm:py-16 text-center shadow-[0_28px_72px_rgba(229,193,123,0.12)]"
             >
-              <div className="mx-auto mb-6 w-14 h-14 rounded-full bg-[#E2B96F]/12 border border-[#E2B96F]/45 flex items-center justify-center candle-glow">
-                <Flame className="w-6 h-6 text-[#F3D59B] fill-[#E2B96F]/70" aria-hidden="true" />
+              <div className="mx-auto mb-6 w-14 h-14 rounded-full bg-[#E5C17B]/12 border border-[#E5C17B]/40 flex items-center justify-center candle-glow">
+                <Flame className="w-6 h-6 text-[#F3DBA8] fill-[#E5C17B]/70" aria-hidden="true" />
               </div>
 
-              <h2 className="font-display text-3xl sm:text-4xl font-medium text-[#F6F1E7] leading-tight mb-4 text-balance">
-                Главные слова всегда в деле и в сердце
+              <h2 className="font-display text-3xl sm:text-5xl font-medium text-[#FAF5EB] leading-tight mb-4 text-balance">
+                Тёплые слова сохранились в сердце
               </h2>
-              <p className="text-sm sm:text-base text-[#C8D7E8] max-w-md mx-auto leading-relaxed mb-8">
-                Пусть всё задуманное на 2027 год сбывается крепко, надёжно и вовремя.
+              <p className="text-sm sm:text-base text-[#DDD3C3] max-w-md mx-auto leading-relaxed mb-8">
+                Пусть всё хорошее, что написано в этом письме, обязательно сбудется в новом 2027 году.
               </p>
 
               <button
                 type="button"
                 onClick={handleRestore}
-                className="h-11 px-5 rounded-full border border-[#E2B96F]/38 text-[#F3D59B] text-xs font-medium hover:bg-[#E2B96F]/12 transition-colors inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F]"
+                className="h-11 px-5 rounded-full border border-[#E5C17B]/35 text-[#F3DBA8] text-xs font-medium hover:bg-[#E5C17B]/12 transition-colors inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B]"
               >
                 <RotateCcw className="w-3.5 h-3.5" aria-hidden="true" />
                 <span>Вернуть письмо</span>
@@ -351,7 +351,7 @@ export function LetterChapter({
         </AnimatePresence>
       </div>
 
-      {/* Bottom action bar — «Зажечь свечу» at the end of the letter */}
+      {/* Bottom action bar — «Зажечь свечу» moved to the end of the letter */}
       <motion.div
         initial={{ opacity: 0, y: 12 }}
         animate={{ opacity: 1, y: 0 }}
@@ -362,9 +362,9 @@ export function LetterChapter({
           <button
             type="button"
             onClick={handleLightCandle}
-            className="h-12 px-6 rounded-full border border-[#E2B96F]/45 text-[#F3D59B] text-sm font-medium hover:bg-[#E2B96F]/14 hover:border-[#E2B96F]/75 active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E2B96F]"
+            className="h-12 px-6 rounded-full border border-[#E5C17B]/45 text-[#F3DBA8] text-sm font-medium hover:bg-[#E5C17B]/14 hover:border-[#E5C17B]/75 active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#E5C17B]"
           >
-            <Flame className="w-4 h-4 text-[#E2B96F]" aria-hidden="true" />
+            <Flame className="w-4 h-4 text-[#E5C17B]" aria-hidden="true" />
             <span>Зажечь свечу</span>
           </button>
         )}
@@ -372,7 +372,7 @@ export function LetterChapter({
         <button
           type="button"
           onClick={onNext}
-          className="h-12 px-7 rounded-full bg-[#E2B96F] text-[#0A101B] text-sm font-semibold hover:bg-[#F3D59B] active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3D59B] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0A101B]"
+          className="h-12 px-7 rounded-full bg-[#E5C17B] text-[#0B1210] text-sm font-semibold hover:bg-[#F3DBA8] active:scale-[0.98] transition-all inline-flex items-center gap-2 cursor-pointer whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#F3DBA8] focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B1210]"
         >
           <span>Открыть пожелания</span>
           <ArrowRight className="w-4 h-4" aria-hidden="true" />

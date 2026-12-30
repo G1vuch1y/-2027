@@ -35,11 +35,11 @@ test('buildGreetingUrl encodes only customized fields cleanly', () => {
   assert.equal(defaultUrl, 'https://holiday.example/card');
 
   const customUrl = buildGreetingUrl('https://holiday.example/card', {
-    to: 'Папе Андрею',
+    to: 'Маме Лене',
     from: 'От Георгия',
   });
   const parsed = parseGreetingParams(new URL(customUrl).search);
-  assert.equal(parsed.to, 'Папе Андрею');
+  assert.equal(parsed.to, 'Маме Лене');
   assert.equal(parsed.from, 'От Георгия');
   assert.equal(parsed.note, DEFAULT_GREETING.note);
 });
